@@ -1,0 +1,6 @@
+{
+  "name": "Find Doctor Bangladesh - ডাক্তার খুঁজুন",
+  "description": "Bilingual healthcare directory and appointment platform for Bangladesh with specialist search, chamber schedules, OpenStreetMap directions, and verification records.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
